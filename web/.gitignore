@@ -134,7 +134,6 @@ pnpm-debug.log*
 node_modules
 dist-ssr
 *.local
-package-lock.json
 .vscode/*
 !.vscode/extensions.json
 .idea
