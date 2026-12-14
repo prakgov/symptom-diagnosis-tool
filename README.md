@@ -22,17 +22,27 @@
 
 # Implementation
 - The application architecture follows the MERN stack model, integrating MongoDB, Express, React, and Node.
-- The application is built for two different platforms (visit the below repositories for further details):
-    - [Web Client using React, Material UI](https://github.com/prak112/Symptom-Checker-frontend)
-    - [Mobile Client using React Native with Expo](https://github.com/prak112/SymptomChecker-frontend-mobile)
-    - [Shared Backend using NodeJS, Express](https://github.com/prak112/Symptom-Checker-backend)
+- The application is built for two different platforms, and all apps live in this monorepo (each folder has its own README):
+    - [Web Client using React, Material UI](/web) in `web/`
+    - [Mobile Client using React Native with Expo](/mobile) in `mobile/`
+    - [Shared Backend using NodeJS, Express](/backend) in `backend/`
+    - The apps were previously separate repositories, imported here with their full git history. Those repositories are archived and their open issues were moved here.
     - Database used is a Document Database, MongoDB Atlas.
 	    - ORM used is Mongoose to handle database schemas and backend-database communication.
         - Check MongoDB page for [setup](https://www.mongodb.com/atlas)
 - See [Project plan](/docs/PLAN.md) for details about implementation and features.
 - See [Process Flows](/docs/PROCESS_FLOWS.md) for understanding User interaction, Application workflows and Database schema
-- This repository will host the deployed version of the final build from the Frontend and Backend repositories.
-    - *...coming soon...*
+
+## Repository layout
+```
+backend/   Express + Mongoose API (Node 20)
+web/       React + Vite + MUI web client
+mobile/    React Native (Expo SDK 50) client
+docs/      Project plan and process flows
+```
+- Each app has its own `package.json`; run `npm install` inside its folder, then `npm run dev` (backend, web) or `npm start` (mobile).
+- Copy `backend/.env.example` to `backend/.env` and set `PORT=3003`, the port the web dev server proxies to.
+- Containerised builds and CI/CD are in progress (see issue #2).
 <!--  
 - [Shared Admin Client using .NET Blazor Server](https://github.com/prak112/SymptomChecker_Admin) 
 - Prototype to understand ICD 11 API  
