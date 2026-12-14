@@ -31,7 +31,9 @@ export function AuthenticationProvider({ children }) {
     const authenticateGuestUser = async () => {
         try {
             const guestUser = await authServices.createGuestUser()
-            setUser(guestUser.username)
+            // store the complete user payload for global access 
+            window.sessionStorage.setItem('authenticatedUser', JSON.stringify(guestUser))
+            setUser(guestUser)
             setIsAuthenticated(true)
             showAlert('Guest user access authorized.', 'success')
         } catch (error) {
@@ -58,9 +60,9 @@ export function AuthenticationProvider({ children }) {
     const authenticateUser = async(credentials) => {
         try {
             const authorizedUser = await authServices.authenticateUser(credentials)
-            // store username in sessionStorage for global access 
-            window.sessionStorage.setItem('authenticatedUser', authorizedUser.username)
-            setUser(authorizedUser.username)
+            // store the complete user payload for global access 
+            window.sessionStorage.setItem('authenticatedUser', JSON.stringify(authorizedUser))
+            setUser(authorizedUser)
             setIsAuthenticated(true)
             showAlert('Logged in successfully!', 'success') // success alert
         } catch (error) {

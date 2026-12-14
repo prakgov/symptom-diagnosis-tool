@@ -11,6 +11,9 @@ export default function UserProfile() {
     const { user } = useContext(UserContext);
     const navigate = useNavigate()
 
+    const username = typeof user === 'string' ? user : user?.username
+    const registrationTime = typeof user === 'string' ? '' : user?.registrationTime
+
     // styles
     const centeredDivStyle = {
         display: "flex",
@@ -30,10 +33,10 @@ export default function UserProfile() {
         <div style={centeredDivStyle}>
             <Typography variant="h5">User Information</Typography>
             <Typography variant="subtitle1">
-                Username : {user ? user.toUpperCase() : 'N/A'}
+                Username : {username ? username.toUpperCase() : 'N/A'}
             </Typography>
             <Typography variant="subtitle2">
-                Using since : {user.registrationTime ? user.registrationTime : 'N/A'}
+                Using since : {registrationTime ? registrationTime : 'N/A'}
             </Typography>
             <Button 
                 color="info"

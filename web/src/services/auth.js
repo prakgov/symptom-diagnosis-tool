@@ -12,6 +12,7 @@ const createGuestUser = async() => {
         return response.data
     } catch (error) {
         console.error('Error during Guest User registration : ', error)        
+        throw error
     }
 }
 

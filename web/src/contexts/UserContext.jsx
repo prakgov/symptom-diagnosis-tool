@@ -22,7 +22,13 @@ export function UserProvider({ children }){
     useEffect(() => {
         const authorizedUser = window.sessionStorage.getItem('authenticatedUser')
         if(authorizedUser) {
-            setUser(authorizedUser)
+            try {
+                setUser(JSON.parse(authorizedUser))
+            } catch (error) {
+                // sessions from older builds stored the bare username string, not JSON
+                console.warn('Stored user is not JSON, treating it as a username : ', error)
+                setUser({ username: authorizedUser, registrationTime: '' })
+            }
         }
     }, [])
 

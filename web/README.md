@@ -133,7 +133,6 @@ sequenceDiagram
 # Credits
 - **Coding Assistants** : 
     - GitHub Copilot
-    - Pieces Copilot
 - **Documentation Tool** : Mermaid
 
 <hr>
