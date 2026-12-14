@@ -27,7 +27,7 @@
 [Back to TODO log](#features)
 
 # (issue) Generate User history
-- GitHub Issue [#10](https://github.com/prak112/Symptom-Checker-frontend/issues/10)
+- GitHub Issue [#10](https://github.com/prakgov/Symptom-Checker-frontend/issues/10)
 - Components required :
    - ~~Sidebar route to `<History />` page after Authentication~~
    - State component to display data retrieved from *diagnoses* collection from MongoDB

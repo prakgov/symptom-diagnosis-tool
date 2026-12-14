@@ -1,7 +1,7 @@
 # Overview
 - This repository serves as a Web Client for Symptom Checker application.
 - Web Client provides a user-friendly UI for users and is responsible for :
-  - communication with **[Shared Backend](https://github.com/prak112/Symptom-Checker-backend)** 
+  - communication with **[Shared Backend](https://github.com/prakgov/Symptom-Checker-backend)** 
   - authentication prompt modal to register as user or guest
   - main screen with input and analysis selection for diagnosing symptoms,
   - sidebar navigation with access to auth, profile, FAQs and history,
@@ -9,16 +9,21 @@
   - diagnosis screen with summarized display under symptom headings with symptom-relative scoring and redirection for further reading.
 - <em>A disclaimer is clear displayed at the footer of the application UI at all times about possible inaccuracies that could be generated.</em>
 
-- Prototype, plan and implementation of the Symptom Checker application are defined in the [prototype README](https://github.com/prak112/ICD11-SymptomChecker#overview)
-- Tools and Technologies used : 
-    - `react`
-    - `material-ui`
-    - `axios`
+## Tools and Technologies 
+- `vite`
+- `react`
+- `react-native`
+- `material-ui`
+- `axios`
+- `react-router-dom`
+- Node.js
+- GitHub
+- Claude Code
 
 
 ## Workflow
 - Sequence Diagram rendered using *Mermaid*
-- Refer [Backend Workflow](https://github.com/prak112/Symptom-Checker-backend#workflow)
+- Refer [Backend Workflow](https://github.com/prakgov/Symptom-Checker-backend#workflow)
 
 ```mermaid
 sequenceDiagram
@@ -113,7 +118,7 @@ sequenceDiagram
 
 - Clone the project
 ```bash
-    git clone https://github.com/prak112/Symptom-Checker-frontend.git
+    git clone https://github.com/prakgov/symptom-diagnosis-tool.git
 ```
 
 - Install dependencies using `npm`

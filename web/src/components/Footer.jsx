@@ -23,7 +23,7 @@ export default function Footer(){
             </Typography>
             <Divider />
             <Stack id='author' direction='row' spacing={2} justifyContent='center'>
-                <a href="https://github.com/prak112/ICD11-SymptomChecker" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/prakgov/symptom-diagnosis-tool" target="_blank" rel="noopener noreferrer">
                     <GitHubIcon />
                 </a>
                 <Copyright />
